@@ -17,7 +17,17 @@ const sitemap = fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8');
 const sitemapUrls = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => decode(m[1]));
 const preview = process.argv.includes('--preview');
 let checkedLinks = 0;
+let draftPages = 0;
 for (const [route, {html}] of pages) {
+ if (html.trim() === '<!DOCTYPE html>') {
+  const source = path.resolve(__dirname, '../src/pages', `${route.slice(1)}.md`);
+  assert.ok(fs.existsSync(source), `${route}: empty page without a Markdown source`);
+  const frontmatter = fs.readFileSync(source, 'utf8').match(/^---\r?\n([\s\S]*?)\r?\n---/);
+  assert.ok(frontmatter && /^draft:\s*true\s*$/m.test(frontmatter[1]), `${route}: empty page is not a draft`);
+  assert.ok(!sitemapUrls.some(url => new URL(url).pathname === route), `${route}: draft listed in sitemap`);
+  draftPages++;
+  continue;
+ }
  const tags = [...html.matchAll(/<meta\s[^>]+>/g)].map(m => attrs(m[0]));
  const meta = name => tags.filter(t => t.name === name || t.property === name);
  const title = html.match(/<title>(.*?)<\/title>/s)?.[1];
@@ -68,7 +78,7 @@ for (const [route, {html}] of pages) {
   assert.equal(meta('og:title')[0].content, decode(title));
  }
  for (const match of html.matchAll(/<img\s[^>]+>/g)) {
-  const img = attrs(match[0]); assert.ok('alt' in img && img.width && img.height, `${route}: image alt or dimensions missing`);
+  const img = attrs(match[0]); assert.ok(/\balt(?:=|\s|>)/.test(match[0]) && img.width && img.height, `${route}: image alt or dimensions missing`);
  }
  for (const match of html.matchAll(/<(?:a|img|script|link)\b[^>]*>/g)) {
   const tag = attrs(match[0]); const href = tag.href || tag.src;
@@ -82,7 +92,7 @@ for (const [route, {html}] of pages) {
  }
 }
 assert.ok(pages.size > 0, 'Expected built pages to audit');
-assert.equal(sitemapUrls.length, preview ? 0 : pages.size - 1, 'Sitemap must list exactly indexable pages');
+assert.equal(sitemapUrls.length, preview ? 0 : pages.size - draftPages - 1, 'Sitemap must list exactly indexable pages');
 assert.equal(new Set(sitemapUrls).size, sitemapUrls.length, 'Duplicate sitemap entries');
 const robots = fs.readFileSync(path.join(root, 'robots.txt'), 'utf8');
 assert.ok(preview ? robots.includes('Disallow: /') : robots.includes('Allow: /') && robots.includes('/sitemap.xml'));
