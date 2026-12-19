@@ -4,7 +4,7 @@ draft: false
 title: "Shopify High Risk Order: Fulfill, Verify or Cancel?"
 description: "Got a Shopify high risk order? Use a break-even rule and a worked loss calculation to decide whether to fulfill, verify or cancel before anything ships."
 publishedOn: "2026-12-03"
-updatedOn: "2026-12-14"
+updatedOn: "2026-12-19"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-high-risk-order/high-risk-order-decision-hero.svg"
@@ -84,7 +84,7 @@ Stop as soon as the estimate is clearly above or below your break-even line. Low
 
 ## Automate the hold with Shopify Flow
 
-Manual review fails at volume, and it fails worst during sales. Shopify's [high-risk order Flow guide](https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/shopify-flow) describes two templates worth starting from. One captures payment for low and medium-risk orders and avoids capturing payment for high-risk orders. The other cancels high-risk orders, restocks the items, tags the order and customer, and sends an internal email.
+Manual review fails at volume, and it fails worst during sales. Before releasing a flagged parcel, [check the other fulfillment holds](/blog/shopify-order-on-hold) on the same items. Shopify's [high-risk order Flow guide](https://help.shopify.com/en/manual/fulfillment/managing-orders/protecting-orders/shopify-flow) describes two templates worth starting from. One captures payment for low and medium-risk orders and avoids capturing payment for high-risk orders. The other cancels high-risk orders, restocks the items, tags the order and customer, and sends an internal email.
 
 Two setup details from that guide prevent silent failures. Capture workflows do not work if automatic capture is turned on, so switch to manual capture first. And use the "Order risk analyzed" trigger rather than "Order created", because the risk result may not exist when the order is first created.
 
