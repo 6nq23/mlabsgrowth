@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<title>The cost of a shipping credit</title><desc>Illustrative UK example. Savings fall short of the refund by £1.40.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" font-size="42" fill="#131313">
+<text x="100" y="125" fill="#707178" font-size="30" letter-spacing="4">ORDER OPERATIONS</text>
+<text x="100" y="245" font-size="76" font-weight="700">The cost of a shipping credit</text>
+<text x="100" y="340" fill="#707178">Illustrative UK example</text>
+<text x="100" y="470">Costs saved</text><rect x="490" y="400" width="520" height="100" fill="#facc15"/><text x="1040" y="470">£2.60</text>
+<text x="100" y="640">Refund</text><rect x="490" y="570" width="800" height="100" fill="#131313"/><text x="1320" y="640">£4.00</text>
+<path d="M1010 700V730H1290V700" fill="none" stroke="#707178" stroke-width="5"/><text x="1150" y="805" text-anchor="middle">£1.40 shortfall</text>
+</g></svg>

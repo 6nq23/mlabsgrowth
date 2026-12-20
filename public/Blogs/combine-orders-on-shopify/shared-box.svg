@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<title>Separate sales, shared parcel</title><desc>Scarf and gloves orders meet at one shipping box.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" font-size="42" fill="#131313">
+<text x="100" y="125" fill="#707178" font-size="30" letter-spacing="4">ORDER OPERATIONS</text>
+<text x="100" y="245" font-size="76" font-weight="700">Separate sales, shared parcel</text>
+<path d="M510 435H680V705H510M680 570H970" stroke="#131313" stroke-width="7" fill="none"/>
+<path d="M940 540L990 570 940 600Z"/>
+<g transform="translate(105 345)"><rect width="410" height="180" rx="14" fill="#131313"/><text x="40" y="60" fill="#facc15" font-size="26">ORDER SLIP</text><text x="40" y="130" fill="#f6f5f1">Scarf</text></g>
+<g transform="translate(105 615)"><rect width="410" height="180" rx="14" fill="#131313"/><text x="40" y="60" fill="#facc15" font-size="26">ORDER SLIP</text><text x="40" y="130" fill="#f6f5f1">Gloves</text></g>
+<path d="M1020 460L1250 345 1480 460V700L1250 815 1020 700Z" fill="#facc15" stroke="#131313" stroke-width="8"/>
+<path d="M1020 460L1250 575 1480 460M1250 575V815M1135 402L1365 517V595" stroke="#131313" stroke-width="9" fill="none"/>
+</g></svg>
