@@ -4,14 +4,14 @@ draft: false
 title: "Shopify Discount Code Not Working? A Test Plan"
 description: "Shopify discount code not working? Use a controlled cart test to isolate dates, eligibility, stacking, market, channel, draft-order, and app failures."
 publishedOn: "2026-10-27"
-updatedOn: "2026-11-26"
+updatedOn: "2026-12-21"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-discount-code-not-working/shopify-discount-code-failure-hero.svg"
 coverImageAlt: "Shopify discount code passing through a chain of checkout eligibility gates"
 ---
 
-When a Shopify discount code is not working, rebuild the failing checkout and test one rule at a time. Start with the exact error message, then check status, cart eligibility, customer, market, combinations, channel, and any app or draft-order path. Random edits make the failure harder to locate.
+When a Shopify discount code is not working, rebuild the failing checkout and test one rule at a time. Start with the exact error message, then check status, cart eligibility, customer, market, combinations, channel, and any app or draft-order path. Random edits make the failure harder to locate. Once the code works, use the [Shopify discount usage report](/blog/shopify-discount-usage-report) to count orders across overlapping offers.
 
 If the offer should apply without a code, use the [Shopify automatic discount two-cart test](/blog/shopify-automatic-discount-not-working) to isolate eligibility, combinations, market rules, and app conflicts.
 

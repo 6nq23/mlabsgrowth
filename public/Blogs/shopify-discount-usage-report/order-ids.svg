@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Count distinct order IDs</title>
+<desc>Order A appears under both offers but appears once in the final list.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<text x="100" y="110" font-size="30" letter-spacing="5">ILLUSTRATIVE EXAMPLE   /   DAILY TALLY</text>
+<text x="96" y="220" font-size="78" font-weight="700">Count each order once</text>
+<path d="M630 425L980 415M630 425L980 570M630 715L980 415M630 715L980 725" stroke="#707178" stroke-width="6"/>
+<rect x="90" y="360" width="540" height="130" rx="30" fill="#131313"/>
+<text x="135" y="441" font-size="48" fill="#f6f5f1">WELCOME    A + B</text>
+<rect x="90" y="650" width="540" height="130" rx="30" fill="#131313"/>
+<text x="135" y="731" font-size="48" fill="#f6f5f1">Bundle          A + C</text>
+<rect x="980" y="350" width="540" height="130" rx="30" fill="#facc15"/>
+<text x="1025" y="431" font-size="48" fill="#131313">Order A</text>
+<rect x="980" y="505" width="540" height="130" rx="30" fill="#131313"/>
+<text x="1025" y="586" font-size="48" fill="#f6f5f1">Order B</text>
+<rect x="980" y="660" width="540" height="130" rx="30" fill="#131313"/>
+<text x="1025" y="741" font-size="48" fill="#f6f5f1">Order C</text>
+</svg>
