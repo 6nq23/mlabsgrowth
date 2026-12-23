@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Theme Editor Not Loading? Isolate It"
 description: "Shopify theme editor not loading? Isolate browser, theme, template, app, and code failures with safe comparisons before touching the live store."
 publishedOn: "2026-11-29"
-updatedOn: "2026-11-30"
+updatedOn: "2026-12-23"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-theme-editor-not-loading/theme-editor-isolation-hero.svg"
@@ -17,7 +17,7 @@ When the Shopify theme editor is not loading, test whether the failure follows t
 
 ## Shopify theme editor not loading: preserve the scene
 
-Start by recording what actually loads. Can you reach Shopify admin? Does **Online Store > Themes** open? Does the editor frame appear with a blank preview, or does the whole page stall? Can the live storefront render the same template? These are different failure boundaries.
+Start by recording what actually loads. Can you reach Shopify admin? Does **Online Store > Themes** open? Does the editor frame appear with a blank preview, or does the whole page stall? Can the live storefront render the same template? If only the tab icon is missing, [check where your Shopify favicon disappears](/blog/shopify-favicon-not-showing) before troubleshooting the editor. These are different failure boundaries.
 
 Before changing anything, save the theme name, affected template, previewed resource, browser, device, network, timestamp, screenshot, and any visible error. Check [Shopify Status](https://www.shopifystatus.com/) as a current signal, but do not treat a green status page as proof that one store cannot have a problem.
 

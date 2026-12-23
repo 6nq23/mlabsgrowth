@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Where is the icon missing?</title><desc>Match the affected page with the setting or file to inspect.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<rect x="100" y="90" width="52" height="12" fill="#facc15"/>
+<text x="100" y="200" font-size="78" font-weight="700">Where is the icon missing?</text>
+<g transform="translate(100 280)">
+<rect width="1400" height="146" rx="24" fill="#131313"/>
+<text x="46" y="89" font-size="43" fill="#f6f5f1">Live storefront</text>
+<path d="M510 73H600M570 43L600 73L570 103" fill="none" stroke="#facc15" stroke-width="10"/>
+<text x="675" y="89" font-size="41" fill="#f6f5f1">Published theme and image file</text></g>
+<g transform="translate(100 456)">
+<rect width="1400" height="146" rx="24" fill="#131313"/>
+<text x="46" y="89" font-size="43" fill="#f6f5f1">Google results</text>
+<path d="M510 73H600M570 43L600 73L570 103" fill="none" stroke="#facc15" stroke-width="10"/>
+<text x="675" y="89" font-size="41" fill="#f6f5f1">Homepage and crawler access</text></g>
+<g transform="translate(100 632)">
+<rect width="1400" height="146" rx="24" fill="#131313"/>
+<text x="46" y="89" font-size="43" fill="#f6f5f1">Checkout or sign-in</text>
+<path d="M510 73H600M570 43L600 73L570 103" fill="none" stroke="#facc15" stroke-width="10"/>
+<text x="675" y="89" font-size="41" fill="#f6f5f1">Plus plan and branding settings</text></g>
+</svg>
