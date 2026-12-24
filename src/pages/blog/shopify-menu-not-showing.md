@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Menu Not Showing? Find the Missing Link"
 description: "Fix a Shopify menu not showing by testing menu data, header assignment, nesting, apps, theme rendering, and mobile behavior in the right order."
 publishedOn: "2026-11-30"
-updatedOn: "2026-11-30"
+updatedOn: "2026-12-24"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-menu-not-showing/menu-visibility-hero.svg"
@@ -34,7 +34,7 @@ Do not begin by rebuilding navigation. A missing entry can be a valid menu recor
 
 Shopify moved menu management under **Content > Menus**, a change reflected in recurring [Shopify Community questions](https://community.shopify.com/t/navigation-settings-disappeared-from-under-the-online-store-settings-bar/379224). Finding the screen is not the same as proving the storefront uses that menu.
 
-Open the affected menu and inspect one missing link. Confirm its destination is valid and the item is saved. If it is meant to be a child, make sure it is visibly indented beneath its parent. Shopify's [drop-down menu instructions](https://help.shopify.com/en/manual/online-store/menus-and-links/drop-down-menus) say nested items must be fully placed under the header item; they also note that removing a linked product, collection, or page removes its menu item.
+Open the affected menu and inspect one missing link. Confirm its destination is valid and the item is saved. If the link still opens a retired page, use the [Shopify URL redirect checklist](/blog/shopify-url-redirects-not-working) to check the old path. If it is meant to be a child, make sure it is visibly indented beneath its parent. Shopify's [drop-down menu instructions](https://help.shopify.com/en/manual/online-store/menus-and-links/drop-down-menus) say nested items must be fully placed under the header item; they also note that removing a linked product, collection, or page removes its menu item.
 
 Next, open the **published** theme's Header settings and record the assigned menu. A common false positive is editing “Main menu” in Content while the live header is configured to render a differently named menu. Check footer and account navigation separately; each can have its own assignment.
 
