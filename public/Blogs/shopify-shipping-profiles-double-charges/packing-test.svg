@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<title>Can they travel together?</title><desc>Compare a small flat print with a poster that needs a separate tube.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313" text-anchor="middle">
+<text x="800" y="150" font-size="78" font-weight="700">Can they travel together?</text>
+<path d="M800 305V408H430V512M800 408H1170V512" fill="none" stroke="#707178" stroke-width="8"/>
+<rect x="500" y="224" width="600" height="110" rx="55" fill="#131313"/><text x="800" y="295" font-size="44" fill="#f6f5f1">Notebook + artwork</text>
+<rect x="100" y="502" width="660" height="247" rx="32" fill="#facc15" stroke="#131313" stroke-width="6"/>
+<text x="430" y="601" font-size="48" font-weight="700">Shared mailer</text>
+<text x="430" y="676" font-size="34">Test a shared flat rate</text>
+<rect x="840" y="502" width="660" height="247" rx="32" fill="#f6f5f1" stroke="#131313" stroke-width="6"/>
+<text x="1170" y="601" font-size="48" font-weight="700">Separate tube</text>
+<text x="1170" y="676" font-size="34">Check the extra postage</text>
+</g></svg>

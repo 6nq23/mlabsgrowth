@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<title>Why did shipping double?</title><desc>A bound notebook and a small art print each bring a shipping rate to checkout.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313" text-anchor="middle">
+<text x="800" y="150" font-size="78" font-weight="700">Why did shipping double?</text>
+<g stroke="#131313" stroke-width="9" fill="#facc15">
+<rect x="315" y="250" width="330" height="390" rx="26"/><path d="M375 250V640M440 370H580M440 410H540"/>
+<path d="M930 282H1290V610H930Z" fill="none"/><circle cx="1160" cy="380" r="47"/><path d="M968 565L1070 422L1150 510L1190 466L1252 565Z"/>
+<path d="M741 449H859M800 390V508"/></g>
+<g font-size="46" font-weight="700"><text x="480" y="744">General rate</text><text x="1110" y="744">Poster rate</text></g>
+</g></svg>
