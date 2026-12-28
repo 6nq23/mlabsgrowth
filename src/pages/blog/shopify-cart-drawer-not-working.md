@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Cart Drawer Not Working? Trace the Break"
 description: "Shopify cart drawer not working? Separate cart state from drawer rendering, then isolate theme, app, section response, and device failures without guesswork."
 publishedOn: "2026-11-24"
-updatedOn: "2026-11-24"
+updatedOn: "2026-12-26"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-cart-drawer-not-working/cart-drawer-state-hero.svg"
@@ -19,7 +19,7 @@ Do not replace the drawer script yet. Preserve one reproducible test, compare th
 
 ## Shopify cart drawer not working: split the symptom
 
-Start with a product and variant that you know can be purchased. In a private window, add it once and record exactly what happens: does the drawer open, does the cart icon change, and does the item appear on the full cart page after a refresh?
+Start with a product and variant that you know can be purchased. In a private window, add it once and record exactly what happens: does the drawer open, does the cart icon change, and does the item appear on the full cart page after a refresh? If the items survive but a gift message disappears, [trace Shopify order notes from cart to packing](/blog/shopify-order-notes).
 
 Use the result to choose the next test:
 

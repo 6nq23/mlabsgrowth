@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<title>Five orders. Three mugs.</title><desc>Each ticket needs a mug. Two spaces on the shelf are empty.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313">
+<text x="95" y="106" font-size="30" letter-spacing="5">INVENTORY   /   ILLUSTRATIVE EXAMPLE</text>
+<text x="90" y="225" font-size="78" font-weight="700">Five orders. Three mugs.</text>
+<g transform="translate(100 320)">
+<rect width="250" height="104" rx="15" fill="#131313"/>
+<text x="125" y="66" text-anchor="middle" font-size="34" fill="#f6f5f1">ORDER 01</text>
+<rect y="155" width="250" height="250" rx="7" fill="#facc15" stroke="#131313" stroke-width="4" />
+<path d="M70 235h96v89q0 22-22 22H92q-22 0-22-22ZM166 250h12a28 28 0 0 1 0 56h-12" fill="none" stroke="#131313" stroke-width="10"/></g>
+<g transform="translate(385 320)">
+<rect width="250" height="104" rx="15" fill="#131313"/>
+<text x="125" y="66" text-anchor="middle" font-size="34" fill="#f6f5f1">ORDER 02</text>
+<rect y="155" width="250" height="250" rx="7" fill="#facc15" stroke="#131313" stroke-width="4" />
+<path d="M70 235h96v89q0 22-22 22H92q-22 0-22-22ZM166 250h12a28 28 0 0 1 0 56h-12" fill="none" stroke="#131313" stroke-width="10"/></g>
+<g transform="translate(670 320)">
+<rect width="250" height="104" rx="15" fill="#131313"/>
+<text x="125" y="66" text-anchor="middle" font-size="34" fill="#f6f5f1">ORDER 03</text>
+<rect y="155" width="250" height="250" rx="7" fill="#facc15" stroke="#131313" stroke-width="4" />
+<path d="M70 235h96v89q0 22-22 22H92q-22 0-22-22ZM166 250h12a28 28 0 0 1 0 56h-12" fill="none" stroke="#131313" stroke-width="10"/></g>
+<g transform="translate(955 320)">
+<rect width="250" height="104" rx="15" fill="#facc15"/>
+<text x="125" y="66" text-anchor="middle" font-size="34" fill="#131313">ORDER 04</text>
+<rect y="155" width="250" height="250" rx="7" fill="none" stroke="#131313" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="125" y="296" text-anchor="middle" font-size="36">SHORT</text></g>
+<g transform="translate(1240 320)">
+<rect width="250" height="104" rx="15" fill="#facc15"/>
+<text x="125" y="66" text-anchor="middle" font-size="34" fill="#131313">ORDER 05</text>
+<rect y="155" width="250" height="250" rx="7" fill="none" stroke="#131313" stroke-width="4" stroke-dasharray="12 10"/>
+<text x="125" y="296" text-anchor="middle" font-size="36">SHORT</text></g><path d="M80 750H1520" stroke="#131313" stroke-width="16"/>
+</g></svg>

@@ -4,14 +4,14 @@ draft: false
 title: "Shopify Checkout Button Not Working? Find the Break"
 description: "Shopify checkout button not working? Use a controlled cart test to isolate button, theme, app, device, redirect, and hosted checkout failures."
 publishedOn: "2026-11-21"
-updatedOn: "2026-12-13"
+updatedOn: "2026-12-27"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-checkout-button-not-working/checkout-handoff-hero.svg"
 coverImageAlt: "Cart checkout button passing an order into Shopify hosted checkout"
 ---
 
-If your Shopify checkout button is not working, first find out whether the button cannot be clicked, submits nothing, or sends the shopper to a page that fails. Test one fixed cart in a private window and a clean theme preview; the difference shows whether to investigate the cart interface, storefront code, or Shopify Checkout.
+If your Shopify checkout button is not working, first find out whether the button cannot be clicked, submits nothing, or sends the shopper to a page that fails. Test one fixed cart in a private window and a clean theme preview; the difference shows whether to investigate the cart interface, storefront code, or Shopify Checkout. Once the button opens checkout, [place a Shopify test order](/blog/shopify-test-order) to check whether the cart total survives a declined payment and retry.
 
 <figure class="blog-feature-image"><img src="/Blogs/shopify-checkout-button-not-working/checkout-handoff-hero.svg" alt="Cart checkout button passing an order into Shopify hosted checkout" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>The checkout button is a handoff from the theme-controlled cart to Shopify's hosted checkout.</figcaption></figure>
 

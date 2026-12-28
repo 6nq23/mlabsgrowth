@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>After the shirt ships</title><desc>Unfulfilled becomes On hold while the belt waits for engraving.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<text x="100" y="112" font-size="30" letter-spacing="5">FULFILLMENT / STATUS CHANGE</text>
+<text x="96" y="220" font-size="82" font-weight="bold">After the shirt ships</text>
+<g transform="translate(100 305)">
+<rect width="660" height="480" rx="35" fill="#131313"/>
+<g fill="#f6f5f1">
+<text x="54" y="88" font-size="40">BEFORE</text>
+<text x="54" y="189" font-size="43">Shirt / Unfulfilled</text><text x="54" y="255" font-size="43">Belt / On hold</text><path d="M54 313H606" stroke="#707178" stroke-width="3"/>
+<text x="54" y="409" font-size="58" font-weight="bold">Unfulfilled</text></g></g>
+<g transform="translate(840 305)">
+<rect width="660" height="480" rx="35" fill="#facc15"/>
+<g fill="#131313">
+<text x="54" y="88" font-size="40">AFTER</text>
+<text x="54" y="189" font-size="43">Shirt / Fulfilled</text><text x="54" y="255" font-size="43">Belt / On hold</text><path d="M54 313H606" stroke="#707178" stroke-width="3"/>
+<text x="54" y="409" font-size="58" font-weight="bold">On hold</text></g></g>
+</svg>

@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Stock Count: A Variance-First Workflow"
 description: "Run a Shopify stock count without overwriting good data. Use this variance-first workflow to count, review, approve and trace inventory changes."
 publishedOn: "2026-10-21"
-updatedOn: "2026-11-20"
+updatedOn: "2026-12-22"
 category: "Inventory & planning"
 author: "Mehul"
 coverImage: "/Blogs/shopify-stock-count/shopify-stock-count-hero.svg"
@@ -15,7 +15,7 @@ A Shopify stock count should compare shelf quantities with recorded on-hand inve
 
 <figure class="blog-feature-image"><img src="/Blogs/shopify-stock-count/shopify-stock-count-hero.svg" alt="Warehouse shelf counts moving through review before Shopify inventory approval" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>A good stock count separates observation, investigation, and approval instead of treating every mismatch as an instant correction.</figcaption></figure>
 
-The feature is new, but the operating question is familiar: when physical stock and Shopify disagree, which number should you trust? The answer is neither by default. Freeze the scope, count what is present, investigate the gap, and approve only the lines you can defend.
+The feature is new, but the operating question is familiar: when physical stock and Shopify disagree, which number should you trust? The answer is neither by default. Freeze the scope, count what is present, investigate the gap, and approve only the lines you can defend. If Available is below zero, [diagnose Shopify negative inventory](/blog/shopify-negative-inventory) before changing the shelf count.
 
 ## What changed in Shopify stock counts?
 

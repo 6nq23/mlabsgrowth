@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<title>A gift message in transit</title>
+<desc>A message for Sam travels from cart to admin to the printed card.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313">
+<path fill="#facc15" d="M90 82h60v60H90z"/>
+<text x="180" y="125" font-size="34" letter-spacing="5">SHOPIFY  /  ORDER NOTES</text>
+<text x="85" y="250" font-size="76" font-weight="700">From cart to birthday card</text>
+<g transform="translate(90 350)">
+<rect width="420" height="365" rx="24" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+<text x="32" y="72" font-size="40" font-weight="700">Shopping cart</text>
+<path d="M30 108H390" stroke="#131313" stroke-width="3"/>
+<text x="32" y="173" font-size="26">MESSAGE</text>
+<text x="32" y="245" font-size="36" font-style="italic">Happy birthday!</text>
+<text x="32" y="305" font-size="32">Love, Kai</text>
+<path d="M437 183h45m-16 -16 16 16 -16 16" fill="none" stroke="#131313" stroke-width="5"/>
+</g>
+<g transform="translate(590 350)">
+<rect width="420" height="365" rx="24" fill="#f6f5f1" stroke="#131313" stroke-width="4"/>
+<text x="32" y="72" font-size="40" font-weight="700">Order details</text>
+<path d="M30 108H390" stroke="#131313" stroke-width="3"/>
+<text x="32" y="173" font-size="26">NOTES</text>
+<text x="32" y="245" font-size="36" font-style="italic">Happy birthday!</text>
+<text x="32" y="305" font-size="32">Love, Kai</text>
+<path d="M437 183h45m-16 -16 16 16 -16 16" fill="none" stroke="#131313" stroke-width="5"/>
+</g>
+<g transform="translate(1090 350)">
+<rect width="420" height="365" rx="24" fill="#facc15" stroke="#131313" stroke-width="4"/>
+<text x="32" y="72" font-size="40" font-weight="700">Gift card</text>
+<path d="M30 108H390" stroke="#131313" stroke-width="3"/>
+<text x="32" y="173" font-size="26">TO SAM</text>
+<text x="32" y="245" font-size="36" font-style="italic">Happy birthday!</text>
+<text x="32" y="305" font-size="32">Love, Kai</text>
+
+</g>
+<text x="90" y="815" font-size="32" fill="#707178">Compare the wording and signature at every step.</text>
+</g></svg>

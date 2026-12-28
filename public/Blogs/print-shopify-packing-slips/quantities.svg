@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Split shipment quantities</title><desc>Three shirts split into two for the warehouse and one for the branch.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<text x="100" y="108" font-size="32" font-weight="700">SPLIT ORDER   /   ILLUSTRATIVE EXAMPLE</text>
+<text x="96" y="225" font-size="94" font-weight="700">Follow the shirt count</text>
+<path d="M630 580H780V405H920M780 580V730H920" stroke="#707178" stroke-width="8" fill="none"/>
+<text x="110" y="450" font-size="44" font-weight="700">Ordered  ·  3</text><path transform="translate(110 510)" d="M0 28 42 0Q65 34 88 0L130 28 110 64 99 58V150H31V58L20 64Z" fill="#facc15" stroke="#131313" stroke-width="6"/><path transform="translate(275 510)" d="M0 28 42 0Q65 34 88 0L130 28 110 64 99 58V150H31V58L20 64Z" fill="#facc15" stroke="#131313" stroke-width="6"/><path transform="translate(440 510)" d="M0 28 42 0Q65 34 88 0L130 28 110 64 99 58V150H31V58L20 64Z" fill="#facc15" stroke="#131313" stroke-width="6"/>
+<text x="960" y="330" font-size="44" font-weight="700">Warehouse  ·  2</text><path transform="translate(960 370)" d="M0 28 42 0Q65 34 88 0L130 28 110 64 99 58V150H31V58L20 64Z" fill="#facc15" stroke="#131313" stroke-width="6"/><path transform="translate(1120 370)" d="M0 28 42 0Q65 34 88 0L130 28 110 64 99 58V150H31V58L20 64Z" fill="#facc15" stroke="#131313" stroke-width="6"/><text x="960" y="625" font-size="44" font-weight="700">Branch  ·  1</text><path transform="translate(960 665)" d="M0 28 42 0Q65 34 88 0L130 28 110 64 99 58V150H31V58L20 64Z" fill="#facc15" stroke="#131313" stroke-width="6"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Paid order, separate parcels</title><desc>The shirt is ready and the belt is waiting for approval.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<text x="100" y="112" font-size="30" letter-spacing="5">FULFILLMENT / PACKING DESK</text>
+<text x="96" y="220" font-size="82" font-weight="bold">Paid order, separate parcels</text>
+<g transform="translate(100 305)">
+<rect width="660" height="480" rx="35" fill="#131313"/>
+<g fill="#f6f5f1">
+<text x="54" y="88" font-size="40">SHOP</text>
+<g transform="translate(268 135)"><path d="M-45 30L22 0Q62 48 102 0L169 30L144 89L124 78V158H0V78L-20 89Z"/></g>
+<text x="54" y="409" font-size="58" font-weight="bold">Shirt ready</text></g></g>
+<g transform="translate(840 305)">
+<rect width="660" height="480" rx="35" fill="#facc15"/>
+<g fill="#131313">
+<text x="54" y="88" font-size="40">WORKSHOP</text>
+<g transform="translate(268 135)"><rect width="44" height="145"/><rect x="80" width="44" height="145"/></g>
+<text x="54" y="409" font-size="58" font-weight="bold">Belt on hold</text></g></g>
+</svg>

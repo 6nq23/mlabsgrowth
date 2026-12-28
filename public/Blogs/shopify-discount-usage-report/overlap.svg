@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>One basket, overlapping offers</title>
+<desc>A bag links to both a code and an automatic discount.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<text x="100" y="110" font-size="30" letter-spacing="5">SHOPIFY   /   DISCOUNT REPORTS</text>
+<text x="96" y="220" font-size="78" font-weight="700">One basket, overlapping offers</text>
+<path d="M480 570H720V425H890M720 570V715H890" fill="none" stroke="#707178" stroke-width="8"/>
+<path d="M170 440H550L600 780H120Z" fill="#facc15" stroke="#131313" stroke-width="10"/>
+<path d="M260 500V410a100 100 0 0 1 200 0V500" fill="none" stroke="#131313" stroke-width="16"/>
+<rect x="870" y="360" width="620" height="130" rx="30" fill="#131313"/>
+<text x="915" y="441" font-size="48" fill="#f6f5f1">WELCOME</text>
+<rect x="870" y="650" width="620" height="130" rx="30" fill="#131313"/>
+<text x="915" y="731" font-size="48" fill="#f6f5f1">Automatic bundle</text>
+</svg>

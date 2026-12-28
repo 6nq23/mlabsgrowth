@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Pack by parcel</title><desc>Two shirts in a box beside their matching packing slip.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<text x="100" y="108" font-size="32" font-weight="700">DISPATCH   /   PACKING SLIPS</text>
+<text x="96" y="225" font-size="94" font-weight="700">What’s in this box?</text>
+<path d="M160 440H800V790H160Z M160 440L82 306H878L800 440" stroke="#131313" fill="none" stroke-width="9"/>
+<path transform="translate(270 538)" d="M0 28 42 0Q65 34 88 0L130 28 110 64 99 58V150H31V58L20 64Z" fill="#facc15" stroke="#131313" stroke-width="6"/><path transform="translate(540 538)" d="M0 28 42 0Q65 34 88 0L130 28 110 64 99 58V150H31V58L20 64Z" fill="#facc15" stroke="#131313" stroke-width="6"/>
+<rect x="960" y="310" width="520" height="480" rx="14" stroke="#131313" fill="none" stroke-width="8"/>
+<text x="1010" y="410" font-size="54" font-weight="700">In this parcel</text><path d="M1010 465H1430M1010 630H1430" stroke="#707178" stroke-width="4"/><text x="1010" y="565" font-size="40" font-weight="700">Shirt  /  M</text><text x="1010" y="615" font-size="26" font-weight="700">Pair</text><path d="M1310 546l30 30 72-85" stroke="#facc15" stroke-width="24" fill="none"/><text x="1010" y="725" font-size="30" font-weight="700">Illustrative example</text>
+</svg>

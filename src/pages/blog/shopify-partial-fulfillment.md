@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Partial Fulfillment for Split Shipments"
 description: "Use Shopify partial fulfillment to ship available items now, match tracking to each parcel and keep backordered units visible to the next warehouse shift."
 publishedOn: "2026-12-18"
-updatedOn: "2026-12-18"
+updatedOn: "2026-12-25"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-partial-fulfillment/split-shipment.svg"
@@ -12,6 +12,10 @@ coverImageAlt: "A packed parcel leaves while the matching backorder stays open"
 ---
 
 Use Shopify partial fulfillment to ship the items you have ready and leave the rest open on the same order. In the unfulfilled section, deselect anything staying behind, reduce the quantity for any partly packed line and attach tracking for the parcel leaving now.
+
+Before sealing each box, [print Shopify packing slips](/blog/print-shopify-packing-slips) and check the quantity against the contents.
+
+If separate purchases are leaving together, check how to [combine orders on Shopify for shipping](/blog/combine-orders-on-shopify) while keeping each sale traceable.
 
 <figure class="blog-feature-image"><img src="/Blogs/shopify-partial-fulfillment/split-shipment.svg" alt="A packed parcel leaves while the matching backorder stays open" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>The packing bench decides what goes on the shipment record.</figcaption></figure>
 

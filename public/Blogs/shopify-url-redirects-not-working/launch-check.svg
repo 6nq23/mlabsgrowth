@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Which link needs changing?</title><desc>Live pages need a campaign edit. Eligible broken paths can redirect.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<rect x="90" y="82" width="50" height="32" rx="16" fill="#facc15"/>
+<text x="163" y="110" font-size="29" letter-spacing="4">STOREFRONT / LAUNCH CHECK</text>
+<text x="85" y="232" font-size="83" font-weight="700">Which link needs changing?</text>
+<g transform="translate(90 315)">
+<rect width="1420" height="218" rx="32" fill="#131313"/>
+<g fill="#f6f5f1">
+<text x="60" y="80" font-size="30" letter-spacing="2">Still selling?</text>
+<text x="60" y="151" font-size="52" font-weight="700">Keep the listing</text>
+<path d="M545 109h180m-38-38 38 38-38 38" fill="none" stroke="#facc15" stroke-width="10"/>
+<text x="810" y="105" font-size="51" font-weight="700">Edit the ad link</text>
+<text x="810" y="158" font-size="34">Test the advertised variant</text></g></g>
+<g transform="translate(90 568)">
+<rect width="1420" height="218" rx="32" fill="#facc15"/>
+<g fill="#131313">
+<text x="60" y="80" font-size="30" letter-spacing="2">Retired?</text>
+<text x="60" y="151" font-size="52" font-weight="700">Check eligibility</text>
+<path d="M545 109h180m-38-38 38 38-38 38" fill="none" stroke="#131313" stroke-width="10"/>
+<text x="810" y="105" font-size="51" font-weight="700">Redirect the path</text>
+<text x="810" y="158" font-size="34">Verify the local collection</text></g></g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>One store, two different icons</title><desc>The browser tab shows a diamond while search shows a placeholder.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<rect x="100" y="90" width="52" height="12" fill="#facc15"/>
+<text x="100" y="200" font-size="78" font-weight="700">One store, two different icons</text>
+<rect x="100" y="290" width="1400" height="480" rx="40" fill="#131313"/>
+<path fill="#f6f5f1" d="M160 450V374Q160 340 194 340H700Q734 340 734 374V450Z"/>
+<path fill="#facc15" stroke="#131313" stroke-width="4" d="M230 358l36 36-36 36-36-36Z"/>
+<text x="300" y="410" font-size="46">Jackets</text>
+<text x="825" y="409" fill="#f6f5f1" font-size="38">Browser tab</text>
+<path stroke="#707178" stroke-width="3" d="M160 500H1440"/>
+<circle cx="230" cy="625" r="48" fill="none" stroke="#facc15" stroke-width="5" stroke-dasharray="10 8"/>
+<text x="215" y="644" font-size="54" fill="#facc15">?</text>
+<path stroke="#f6f5f1" stroke-width="18" d="M320 600H685M320 650H535"/>
+<text x="825" y="640" fill="#f6f5f1" font-size="38">Search result</text>
+</svg>
