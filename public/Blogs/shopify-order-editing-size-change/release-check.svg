@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Before dispatch</title><desc>Confirm the variant and amount before releasing the parcel.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<rect x="90" y="80" width="70" height="14" fill="#facc15"/>
+<text x="90" y="205" font-size="92" font-weight="700">Before dispatch</text>
+<text x="94" y="275" font-size="38" fill="#707178">Confirm the variant and amount before releasing the parcel.</text>
+<path d="M640 450 H820 V700 H640 M820 575 H990" stroke="#131313" stroke-width="9" fill="none"/>
+<circle cx="820" cy="575" r="22"/>
+<rect x="90" y="360" width="550" height="180" rx="32" fill="none" stroke="#131313" stroke-width="6"/><text x="150" y="465" font-size="46">Tag matches order</text>
+<rect x="90" y="610" width="550" height="180" rx="32" fill="none" stroke="#131313" stroke-width="6"/><text x="150" y="715" font-size="46">Balance verified</text>
+<rect x="990" y="435" width="520" height="280" rx="48" fill="#facc15"/>
+<text x="1250" y="595" text-anchor="middle" font-size="60" font-weight="700">Release parcel</text>
+</svg>
