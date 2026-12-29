@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Cancel Order vs Refund: Which Comes First?"
 description: "Compare Shopify cancel order vs refund options for paid, unpaid and partly shipped orders. Stop unwanted dispatches and avoid sending money back twice."
 publishedOn: "2026-12-17"
-updatedOn: "2026-12-17"
+updatedOn: "2026-12-29"
 category: "COD & order operations"
 author: "Mehul"
 coverImage: "/Blogs/shopify-cancel-order-vs-refund/parcel-and-payment.svg"
@@ -12,6 +12,8 @@ coverImageAlt: "A parcel on hold beside a payment marked for review"
 ---
 
 The Shopify cancel order vs refund decision starts with what the customer still wants delivered. Cancel an eligible order when the entire shipment should stop, and use a refund to return money the store collected. If the customer wants to keep part of the order, hold the parcel while you check whether you can edit it.
+
+For a size swap, follow the [Shopify order editing checklist](/blog/shopify-order-editing-size-change) to verify the replacement with the packer before dispatch.
 
 <figure class="blog-feature-image"><img src="/Blogs/shopify-cancel-order-vs-refund/parcel-and-payment.svg" alt="A parcel on hold beside a payment marked for review" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>A warehouse hold buys time to check the payment before anyone sends money back.</figcaption></figure>
 

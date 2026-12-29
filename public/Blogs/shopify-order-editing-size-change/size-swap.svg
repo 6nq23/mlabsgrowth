@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Same shirt, new size</title><desc>Swap the medium for a large and replace the pick list.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<rect x="90" y="80" width="70" height="14" fill="#facc15"/>
+<text x="90" y="205" font-size="92" font-weight="700">Same shirt, new size</text>
+<text x="94" y="275" font-size="38" fill="#707178">Swap the medium for a large and replace the pick list.</text>
+<g transform="translate(195 355)"><path d="M0 100 L145 0 Q215 100 285 0 L430 100 365 212 320 180 V430 H110 V180 L65 212 Z" stroke="#131313" stroke-width="8" fill="#f6f5f1"/><text x="215" y="300" font-size="150" font-weight="700" text-anchor="middle">M</text></g>
+<g transform="translate(975 355)"><path d="M0 100 L145 0 Q215 100 285 0 L430 100 365 212 320 180 V430 H110 V180 L65 212 Z" stroke="#131313" stroke-width="8" fill="#facc15"/><text x="215" y="300" font-size="150" font-weight="700" text-anchor="middle">L</text></g>
+<path d="M680 560 H905 M825 480 L905 560 825 640" fill="none" stroke="#131313" stroke-width="20"/>
+</svg>
