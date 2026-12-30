@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Local Delivery Not Showing? Test the Cart"
 description: "Shopify local delivery not showing at checkout? Test a mixed cart, address and payment path to find the cause before changing your delivery area."
 publishedOn: "2026-12-16"
-updatedOn: "2026-12-16"
+updatedOn: "2026-12-30"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-local-delivery-not-showing/delivery-route.svg"
@@ -59,7 +59,7 @@ For each item, cross out every site that cannot provide the requested quantity. 
 
 Pay particular attention to accessories supplied by a partner. Use [Shopify’s explanation of inventory across locations and apps](https://help.shopify.com/en/manual/inventory-and-locations/setup/multi-managed-inventory) to check how the accessory is stocked. A supplier might be able to ship a vase directly to the customer while your florist has no way to put it in the van.
 
-If the lists have no shop in common, give the shopper a combination you can dispatch. For a recurring problem, consider stocking the popular accessory alongside the bouquet. Confirm the physical transfer before updating availability. Otherwise the next person to discover the shortage could be the driver.
+If the lists have no shop in common, give the shopper a combination you can dispatch. If the shopper would prefer to collect the order, [check which pickup locations appear at checkout](/blog/shopify-local-pickup-not-showing) before suggesting a branch. For a recurring problem, consider stocking the popular accessory alongside the bouquet. Confirm the physical transfer before updating availability. Otherwise the next person to discover the shortage could be the driver.
 
 ## What if the same basket works for staff?
 
