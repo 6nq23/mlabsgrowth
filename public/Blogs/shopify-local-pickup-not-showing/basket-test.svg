@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Test the office branch</title>
+<desc>Illustrative baskets show that the linen shade blocks collection.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<path d="M96 105H1504" stroke="#707178" stroke-width="2"/>
+<text x="96" y="80" font-size="26" letter-spacing="4">ILLUSTRATIVE EXAMPLE   /   OFFICE BRANCH</text>
+<text x="92" y="223" font-size="82" font-weight="700">Which item blocks pickup?</text>
+<g transform="translate(96 300)"><rect width="1408" height="112" rx="18" fill="none" stroke="#131313" stroke-width="2"/><text x="40" y="72" font-size="44">Brass lamp</text><text x="980" y="72" font-size="40" font-weight="700">Available</text><path d="M1310 54l17 17 32-35" stroke="#131313" stroke-width="7" fill="none"/></g>
+<g transform="translate(96 430)"><rect width="1408" height="112" rx="18" fill="#facc15" stroke="#131313" stroke-width="2"/><text x="40" y="72" font-size="44">Linen shade</text><text x="980" y="72" font-size="40" font-weight="700">Missing</text><path d="M1310 56h48" stroke="#131313" stroke-width="7" fill="none"/></g>
+<g transform="translate(96 560)"><rect width="1408" height="112" rx="18" fill="none" stroke="#131313" stroke-width="2"/><text x="40" y="72" font-size="44">Lamp + linen shade</text><text x="980" y="72" font-size="40" font-weight="700">Missing</text><path d="M1310 56h48" stroke="#131313" stroke-width="7" fill="none"/></g>
+<g transform="translate(96 690)"><rect width="1408" height="112" rx="18" fill="none" stroke="#131313" stroke-width="2"/><text x="40" y="72" font-size="44">Lamp + cotton shade</text><text x="980" y="72" font-size="40" font-weight="700">Available</text><path d="M1310 54l17 17 32-35" stroke="#131313" stroke-width="7" fill="none"/></g>
+</svg>
