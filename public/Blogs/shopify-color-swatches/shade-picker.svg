@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Arial, sans-serif" fill="#131313">
+<title>Choose your fabric</title><desc>A striped shirt with Ink, Graphite and Sun Stripe choices.</desc>
+<defs><pattern id="stripe" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="#f6f5f1"/><rect width="14" height="30" fill="#facc15"/></pattern></defs>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<text x="90" y="144" font-size="84" font-weight="700">Choose your fabric</text>
+<path d="M90 200H1510" stroke="#131313" stroke-width="4"/>
+<path d="M300 280Q400 410 500 280L650 340 730 500 585 560 570 510V800H230V510L215 560 70 500 150 340Z" fill="url(#stripe)" stroke="#131313" stroke-width="8"/>
+<g transform="translate(830 290)"><rect width="650" height="136" rx="28" fill="none" stroke="#707178" stroke-width="2"/><circle cx="85" cy="68" r="46" fill="#131313"/><text x="175" y="86" font-size="54">Ink</text></g><g transform="translate(830 460)"><rect width="650" height="136" rx="28" fill="none" stroke="#707178" stroke-width="2"/><circle cx="85" cy="68" r="46" fill="#707178"/><text x="175" y="86" font-size="54">Graphite</text></g><g transform="translate(830 630)"><rect width="650" height="136" rx="28" fill="none" stroke="#131313" stroke-width="7"/><circle cx="85" cy="68" r="46" fill="url(#stripe)"/><text x="175" y="86" font-size="54">Sun Stripe</text><path d="M540 65l22 22 43-47" stroke="#131313" stroke-width="10" fill="none"/></g>
+</svg>

@@ -4,7 +4,7 @@ draft: false
 title: "Shopify Variant Not Showing? Diagnose the Cause"
 description: "Shopify variant not showing? Use this layered test to isolate product data, market availability, theme, app, and high-variant storefront failures."
 publishedOn: "2026-11-01"
-updatedOn: "2026-11-01"
+updatedOn: "2026-12-31"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-variant-not-showing/shopify-variant-diagnostic-hero.svg"
@@ -40,7 +40,7 @@ For a market-specific failure, preview the storefront as a shopper in the affect
 
 ## Confirm the product template can render choices
 
-If the variant exists and is available, inspect the product template assigned to the affected item. Compare it with a working product that uses the same theme. The option control may be labelled as a variant picker, product options, swatches, or a custom block, depending on the theme.
+If the variant exists and is available, inspect the product template assigned to the affected item. For a working text picker, follow the [Shopify color swatch setup](/blog/shopify-color-swatches) to connect fabric samples to existing choices. Compare it with a working product that uses the same theme. The option control may be labelled as a variant picker, product options, swatches, or a custom block, depending on the theme.
 
 Shopify's developer guide for [supporting product variants](https://shopify.dev/docs/storefronts/themes/product-merchandising/variants) requires a theme to render a selector and update variant-specific media and price after a selection. If no selector appears on an unedited preview theme, recheck the product data. If it appears there but not on the live theme, the fault is inside the live template, its settings, or an added app layer.
 
