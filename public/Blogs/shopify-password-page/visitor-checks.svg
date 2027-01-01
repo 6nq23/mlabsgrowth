@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<title>Can visitors do what you promised?</title><desc>Test email consent, preview access and checkout separately.</desc>
+<rect width="1600" height="900" fill="#f6f5f1"/>
+<g font-family="Inter, Arial, sans-serif" fill="#131313" font-size="36">
+<rect x="100" y="90" width="68" height="14" fill="#facc15"/>
+<text x="100" y="208" font-size="76" font-weight="700">Can visitors do what you promised?</text>
+<g transform="translate(100 300)"><rect width="1400" height="135" rx="20" fill="#131313"/><rect width="310" height="135" rx="20" fill="#facc15"/><text x="40" y="82" font-weight="700">Waitlist</text><text fill="#f6f5f1" x="375" y="82">Confirm email</text><path d="M736 68h86m-25-25 25 25-25 25" stroke="#facc15" stroke-width="6" fill="none"/><text fill="#f6f5f1" x="900" y="82">In launch audience</text></g>
+<g transform="translate(100 470)"><rect width="1400" height="135" rx="20" fill="#131313"/><rect width="310" height="135" rx="20" fill="#facc15"/><text x="40" y="82" font-weight="700">Preview</text><text fill="#f6f5f1" x="375" y="82">Enter password</text><path d="M736 68h86m-25-25 25 25-25 25" stroke="#facc15" stroke-width="6" fill="none"/><text fill="#f6f5f1" x="900" y="82">Collection opens</text></g>
+<g transform="translate(100 640)"><rect width="1400" height="135" rx="20" fill="#131313"/><rect width="310" height="135" rx="20" fill="#facc15"/><text x="40" y="82" font-weight="700">Public sale</text><text fill="#f6f5f1" x="375" y="82">Open ad link</text><path d="M736 68h86m-25-25 25 25-25 25" stroke="#facc15" stroke-width="6" fill="none"/><text fill="#f6f5f1" x="900" y="82">Checkout available</text></g>
+</g></svg>
