@@ -4,7 +4,7 @@ draft: false
 title: "Free Shipping Threshold: A Profit-First Formula"
 description: "Calculate a free shipping threshold from order value, margin and delivery cost, then test it across markets without giving away profit on every order."
 publishedOn: "2026-10-20"
-updatedOn: "2026-11-17"
+updatedOn: "2027-01-02"
 category: "Ecommerce profit & finance"
 author: "Mehul"
 coverImage: "/Blogs/free-shipping-threshold/free-shipping-threshold-hero.svg"
@@ -81,7 +81,7 @@ If the candidate fails only for heavy or remote orders, do not inflate the thres
 
 The checkout message matters too. Baymard's Product Page UX research reports that 64% of users start thinking about shipping on the product page ([Baymard Institute](https://baymard.com/research-articles/avoid-banners-only-free-shipping)). The same Baymard research says 55% abandoned an order because extra costs were too high. Baymard also found that 32% of benchmarked sites showed free-shipping information only in a banner.
 
-State the amount and exclusions near the buy area and cart, not only in the header. The [cart abandonment guide](/blog/cart-abandonment-2026) covers the wider checkout fixes around that price signal.
+State the amount and exclusions near the buy area and cart, not only in the header. Use the [Shopify announcement bar checklist](/blog/shopify-announcement-bar) to check whether a promo code changes what shoppers need to spend. The [cart abandonment guide](/blog/cart-abandonment-2026) covers the wider checkout fixes around that price signal.
 
 ## Regional thresholds need local economics
 

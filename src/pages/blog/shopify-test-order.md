@@ -4,14 +4,14 @@ draft: false
 title: "Shopify Test Order Guide for a Live Store"
 description: "Place a Shopify test order while customers keep buying. Check a declined card, retry payment and keep the simulated order out of your shipping queue."
 publishedOn: "2026-12-27"
-updatedOn: "2026-12-27"
+updatedOn: "2027-01-01"
 category: "Shopify conversion"
 author: "Mehul"
 coverImage: "/Blogs/shopify-test-order/checkout-preview.svg"
 coverImageAlt: "A separate test checkout runs alongside the store’s live payment path"
 ---
 
-To place a Shopify test order on a live store using Shopify Payments, open checkout in preview and turn on test mode in the preview bar. That keeps the simulation in your browser while customers continue paying normally. Before you submit anything, pause automatic fulfillment so a successful test doesn’t send a parcel out the door.
+To place a Shopify test order on a live store using Shopify Payments, open checkout in preview and turn on test mode in the preview bar. That keeps the simulation in your browser while customers continue paying normally. Before you submit anything, pause automatic fulfillment so a successful test doesn’t send a parcel out the door. If you’re preparing for launch, [check the Shopify password page as a new visitor](/blog/shopify-password-page) before you restart sales ads.
 
 <figure class="blog-feature-image"><img src="/Blogs/shopify-test-order/checkout-preview.svg" alt="A separate test checkout runs alongside the store’s live payment path" width="1600" height="900" fetchpriority="high" decoding="async"><figcaption>Choose the scope of the payment test before you enter card details.</figcaption></figure>
 
